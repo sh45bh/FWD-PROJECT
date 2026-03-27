@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Dishes</title>
+    <link rel="stylesheet" href="MainDishes(menu).css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+    
+</head>
+<body>
+    <header>
+        <div class="header">
+          <div class="logo">
+            <img src="logo2.png" alt="Logo" />
+          </div>
+    
+          <div class="nav">
+            <ul class="bar">
+              <a href="index.html">Home</a>
+              <a href="services.html" title="Services">Services</a>
+              <li class="dropdown">
+                <a href="#">Menu</a>
+                <div class="dropdown-content">
+                  <a href="breakfast(menu).html">Breakfast</a>
+                  <a href="MainDishes(menu).html">Main Dishes</a>
+                  <a href="desserts(menu).html">Desserts</a>
+                  <a href="drinks(menu).html">Drinks</a>
+                </div>
+              </li>
+              <a href="reservation.html" title="Book your table">BookTable</a>
+              
+              <li class="dropdown">
+                <a href="aboutus.html">AboutUs</a>
+               
+              </li>
+              <a href="contactus.html">ContactUs</a>
+            </ul>
+          </div>
+          <div class="account">
+            <ul>
+              <a href="index.html">
+                <li class="xyz">
+                  <i class="fa-solid fa-house-chimney"></i>
+                </li>
+              </a>
+              
+              <a href="signup.html" title="Create an account">
+                <li>
+                  <i class="fa-solid fa-user" id="user-lap"></i>
+                </li>
+              </a>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div style="height: 100px;"></div>
+
+      <section class="section-10">
+        <div class="wrapper">
+          <div class="above">
+            <div class="heading">
+              <div class="head">
+                <p>Our Menu</p>
+              </div>
+              <div class="subheading">
+                <p>
+                    Discover a menu inspired by passion and creativity, where each dish is a masterpiece waiting to be savored."
+                </p>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="below">
+        <div class="menu-grid-items visible">
+          <div class="grid-col">
+            <div class="image">
+              <img src="kebab.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>300₹</p>
+              </div>
+              <div class="name">
+                <p>Hara Bhara Kebab</p>
+              </div>
+              <div class="info">
+                <p>
+                  Hara Bhara Kebab is a popular Indian vegetarian appetizer made from a blend of spinach, potatoes, peas, and aromatic spices, shaped into patties and shallow-fried until crispy on the outside and tender on the inside.
+                </p>
+              </div>
+              <a href="#" class="order-btn" onclick="orderNow('Hara Bhara Kebab', '300')">Order Now</a>
+
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="corn croquetets.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>380₹</p>
+              </div>
+              <div class="name">
+                <p>Corn Croquettes</p>
+              </div>
+              <div class="info">
+                <p>
+                  Corn croquettes are savory snacks made from a creamy mixture of corn kernels, mashed potatoes, herbs, and spices. 
+                </p>
+              </div>
+              <a href="#" class="order-btn" onclick="orderNow('Corn Croquettes', '380')" style="margin-top: 5px;">Order Now</a>
+
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="springrolls.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>300₹</p>
+              </div>
+              <div class="name">
+                <p>Veg. Spring Rolls</p>
+              </div>
+              <div class="info">
+                <p>
+                  Vegetable spring rolls are light and crispy appetizers filled with  vegetables.
+                </p>
+              </div>
+              <a href="#" class="order-btn" onclick="orderNowClicked('Veg. Spring Rolls', '300₹')" style="margin-top: 20px;">Order Now</a>
+
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="cheesefries.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>320₹</p>
+              </div>
+              <div class="name">
+                <p>CHEESE BBQ Fries</p>
+              </div>
+              <div class="info">
+                <p>
+                  Crispy golden fries smothered in melted cheese and drizzled with tangy barbecue sauce, creating a satisfying blend of savory and sweet flavors with a delightful gooey texture.Perfect for sharing or as a decadent snack, they're a surefire crowd-pleaser at any gathering.
+                </p>
+              </div>
+              <a href="#" class="order-btn" onclick="orderNowClicked('CHEESE BBQ Fries', '320₹')" style="margin: -1px;">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="FRUITBOWL.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>270₹</p>
+              </div>
+              <div class="name">
+                <p>Fruit Bowl</p>
+              </div>
+              <div class="info">
+                <p>
+                  A fruit bowl is a refreshing medley of freshly cut seasonal fruits, such as strawberries, grapes, pineapple, melon, and kiwi, served in a vibrant arrangement, offering a burst of natural sweetness and vitamins in every bite.Must try for gym freaks.
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="greeksalad.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>350₹</p>
+              </div>
+              <div class="name">
+                <p>Greek Salad</p>
+              </div>
+              <div class="info">
+                <p>
+                  A Greek salad is a classic Mediterranean dish featuring crisp lettuce, juicy tomatoes, cucumbers, red onions, olives, and feta cheese, all tossed in a tangy vinaigrette dressing.This is also good
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="medisalad.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>399₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 35px;">Mediterranean Quinoa Salad</p>
+              </div>
+              <div class="info">
+                <p>Best Salad in the world</p>
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="piriburger.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>319₹</p>
+              </div>
+              <div class="name">
+                <p>Piri Piri Paneer Burger </p>
+              </div>
+              <div class="info">
+                <p>
+                    Crispy and delicious, this burger is made with a mix of spices and herbs, including paprika, cumin, and coriander, and topped with a layer of cheese and a spicy sauce.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="veg burger.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>260₹</p>
+              </div>
+              <div class="name">
+                <p>Veg. Burger</p>
+              </div>
+              <div class="info">
+                <p>
+                   Crispy vegetable patty,seared onions, salt cured tomatoes, house made sauce. 
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="tiktoksandwich.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>320₹</p>
+              </div>
+              <div class="name">
+                <p>Tik-Tok Sandwich</p>
+              </div>
+              <div class="info">
+                <p>
+                    Tikka Paneer, mint dip, mayo, garlic aoli, tomatoes, onions and chatpataa chaat masala.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="cheesegriilled.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>320₹</p>
+              </div>
+              <div class="name">
+                <p>Cheese Grilled Sandwich</p>
+              </div>
+              <div class="info">
+                <p>
+                   Cheese layered with vegetables
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="margerita.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>410₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 33px;">Margherita Cheese Burst Pizza</p>
+              </div>
+              <div class="info">
+                <p>
+                  A decadent delight, featuring a burst of melted mozzarella cheese over a classic combination of tangy tomato sauce and fresh basil leaves, baked to perfection on a crispy crust, offering a simple yet satisfying Italian favorite.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="spicybbqpizza.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>420₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 39px;">Sweet and Spicy Barbeque Pizza</p>
+              </div>
+              <div class="info">
+                <p>
+                  Sweet and spicy BBQ pizza tantalizes taste buds with a harmonious blend of tangy barbecue sauce, tender chicken or veggies, red onions, pineapple for sweetness, and jalapeños for heat, all atop a cheesy crust, delivering a mouthwatering balance of flavors in every slice.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="paneer.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>370₹</p>
+              </div>
+              <div class="name">
+                <p>Paneer Kolhapuri</p>
+              </div>
+              <div class="info">
+                <p>
+                    Paneer doused in a spicy paste of red chillies and Kolhapuri masale, with bell peppers in a red tomato based gravy.Rich tomato gravy with aromatic spices, enveloping succulent cubes of paneer, a savory symphony from Maharashtra's culinary treasure trove.Must try
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="veg handi.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>350₹</p>
+              </div>
+              <div class="name">
+                <p>Veg Handi</p>
+              </div>
+              <div class="info">
+                <p>
+                  A medley of fresh vegetables simmered in a creamy, spiced gravy, served hot from the traditional Indian clay pot.
+
+
+
+
+
+
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="kajucurry.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>490₹</p>
+              </div>
+              <div class="name">
+                <p>Kaju Curry</p>
+              </div>
+              <div class="info">
+                <p>
+                  Kaju curry is a luxurious North Indian dish consisting of creamy cashew nut paste cooked with aromatic spices, onions, tomatoes, and cream, resulting in a velvety smooth gravy that pairs perfectly with rice or naan for a decadent dining experience.It was the bestseller punjabi dish in 2019, and it is now a popular dish in India.Must try
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="dumaloo.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>480₹</p>
+              </div>
+              <div class="name">
+                <p>Dum Aloo</p>
+              </div>
+              <div class="info">
+                <p>
+                  Dum Aloo is a traditional Indian potato dish where baby potatoes are simmered in a flavorful gravy made from onions, tomatoes, yogurt, and spices, resulting in a rich and aromatic delicacy enjoyed across various regions of the country.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="kofta.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>510₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 45px;">Vegetable & Cheese Kofta</p>
+              </div>
+              <div class="info">
+                <p>
+                   A delectable Indian dish featuring deep-fried vegetable and cheese dumplings immersed in a creamy tomato-based gravy, offering a rich and indulgent combination of flavors and textures that's sure to delight the palate.Crisp golden balls filled with a melty cheese center, nestled in a luscious blend 
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="butter chicken.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>520₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 30px;">Butter Chicken Masala</p>
+              </div>
+              <div class="info">
+                <p>
+                  Butter chicken is a beloved Indian dish consisting of tender chicken marinated in a creamy tomato-based sauce enriched with butter, cream, and aromatic spices, delivering a luscious and flavorful culinary experience. 
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="mushroomcorn.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>450₹</p>
+              </div>
+              <div class="name">
+                <p>Corn Capsicum Mushroom</p>
+              </div>
+              <div class="info">
+                <p>
+                  Mushroom, baby corn, and capsicum stir-fry is a vibrant and wholesome dish featuring a medley of fresh vegetables sautéed with garlic, ginger, and soy sauce, creating a flavorful and nutritious addition to any meal.A colorful medley of sweet corn, vibrant capsicum, and earthy mushrooms, sautéed with aromatic spices.New dish added
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="dalmakhani.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>420₹</p>
+              </div>
+              <div class="name">
+                <p>Dal Makhani</p>
+              </div>
+              <div class="info">
+                <p>
+                  Dal Makhani is a classic North Indian dish made from creamy black lentils simmered with tomatoes, butter, cream, and aromatic spices, resulting in a rich and indulgent vegetarian delicacy enjoyed with rice or bread.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="dal bukhara.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>430₹</p>
+              </div>
+              <div class="name">
+                <p>Dal Bukhara</p>
+              </div>
+              <div class="info">
+                <p>
+                  Dal Bukhara is a luxurious Punjabi dish comprising slow-cooked black lentils with tomatoes, ginger, garlic, and cream, infused with smoky flavors from charcoal, creating a velvety and aromatic indulgence fit for royalty.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="yellowdaal.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>350₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 37px;">Seedhi Saadhi Yellow Dal</p>
+              </div>
+              <div class="info">
+                <p>
+                  A simple yet comforting Indian dish made from yellow lentils cooked with onions, tomatoes, garlic, and spices, resulting in a wholesome and nutritious staple enjoyed with rice or bread in households across the country.Feels like homemade Dal
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="PLAINROTI.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>70₹</p>
+              </div>
+              <div class="name">
+                <p>Plain Roti</p>
+              </div>
+              <div class="info">
+                <p>
+                  A staple Indian flatbread made from whole wheat flour, water, and salt, rolled out thin and cooked on a hot griddle until puffy and golden brown, serving as a versatile accompaniment to curries, vegetables, or lentils for a satisfying and balanced meal.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="butter naan.webp" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>110₹</p>
+              </div>
+              <div class="name">
+                <p>Butter Naan</p>
+              </div>
+              <div class="info">
+                <p>
+                  A popular Indian bread made from leavened dough enriched with yogurt, brushed with melted butter, and baked in a tandoor oven, resulting in a soft and fluffy texture with a buttery, slightly crispy exterior, perfect for sopping up curries or enjoying on its own.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="garlicnaan.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>135₹</p>
+              </div>
+              <div class="name">
+                <p>Hariyali Garlic Naan</p>
+              </div>
+              <div class="info">
+                <p>
+                  A flavorful twist on traditional naan, infused with a vibrant blend of fresh green herbs like coriander and mint, along with garlic, creating a fragrant and savory accompaniment to Indian meals, bursting with aromatic goodness in every bite.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="hyderabadibiryani.jpg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>380₹</p>
+              </div>
+              <div class="name">
+                <p>Hyderabadi Biryani</p>
+              </div>
+              <div class="info">
+                <p>
+                  A fragrant rice dish cooked with marinated meat, aromatic spices, and caramelized onions, layered together and slow-cooked to perfection, creating a flavorsome and indulgent meal enjoyed for its rich flavors and tender texture.a regal delight, layers fragrant basmati rice with succulent meat, infused with spices, saffron, and caramelized onions, offering a symphony of flavors in every bite.
+
+
+
+
+
+
+
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="vegpulao.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>360₹</p>
+              </div>
+              <div class="name">
+                <p>Veg Pulao</p>
+              </div>
+              <div class="info">
+                <p>
+                  Veg pulao is a fragrant Indian rice dish cooked with mixed vegetables, aromatic spices, and basmati rice, resulting in a flavorful and wholesome one-pot meal, perfect for any occasion and enjoyed by all. colorful vegetables, and fragrant spices, bringing a burst of flavors in every spoonful.
+
+
+
+
+
+
+
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="mexican hot pot.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>520₹</p>
+              </div>
+              <div class="name">
+                <p>Mexican Hot Pot</p>
+              </div>
+              <div class="info">
+                <p>
+                  A hearty and spicy stew filled with beans, vegetables, and spices like cumin and chili powder, simmered together for a comforting and flavorful dish reminiscent of traditional Mexican cuisine.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="palakkhichdi.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>470₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 63px;">Baked Palak Khichdi</p>
+              </div>
+              <div class="info">
+                <p>
+                  Veg pulao is a fragrant Indian rice dish cooked with mixed vegetables, aromatic spices, and basmati rice, resulting in a flavorful and wholesome one-pot meal, perfect for any occasion and enjoyed by all.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="jeerarice.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>280₹</p>
+              </div>
+              <div class="name">
+                <p>Jeera Rice</p>
+              </div>
+              <div class="info">
+                <p>
+                  Jeera rice is an aromatic Indian dish made by sautéing basmati rice with cumin seeds and other spices, resulting in a flavorful and fragrant side dish that perfectly complements a variety of curries and gravies.
+                  Jeera rice, where basmati grains dance with the earthy fragrance of cumin, creating a simple yet tantalizing accompaniment to any Indian meal, a true celebration of flavors
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+          <div class="grid-col">
+            <div class="image">
+              <img src="thaicurry.jpeg" alt="menu-1" />
+            </div>
+            <div class="content">
+              <div class="price">
+                <p>580₹</p>
+              </div>
+              <div class="name">
+                <p style="line-height: 55px;">Green Thai Curry With Steam Rice</p>
+              </div>
+              <div class="info">
+                <p>
+                  Green Thai curry with steamed rice is a tantalizing blend of coconut milk, green curry paste, vegetables, and fragrant herbs, served alongside fluffy jasmine rice for a harmonious balance of spicy, creamy, and aromatic flavors, evoking the essence of Thai cuisine in every bite.
+                </p>
+              </div>
+              <a href="#" class="order-btn">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="height: 150px;"></div>
+
+      <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>restaurant</h4>
+                    <ul>
+                        <li><a href="aboutus.html">about us</a></li>
+                        <li><a href="services.html">our services</a></li>
+                        <li><a href="#">privacy policy</a></li>
+                        <!-- <li><a href="#">affiliate program</a></li> -->
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <!-- <li><a href="#">shipping</a></li> -->
+                        <!-- <li><a href="#">returns</a></li> -->
+                        <li><a href="#">order status</a></li>
+                        <li><a href="#">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>online  </h4>
+                    <ul>
+                        <li><a href="services.html">our services</a></li>
+                        <li><a href="breakfast(menu).html">menu</a></li>
+                        <li><a href="reservation.html">reservation</a></li>
+                        <li><a href="contactus.html">contact us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+          
+                    </div>
+                </div>
+            </div>
+        </div>
+      </footer>
+      <script>
+        function orderNow(dishName, price) {
+            // Show SweetAlert with dish name and price
+            swal({
+                title: dishName,
+                text: 'Price: ' + price + '₹',
+                icon: 'success',
+                button: 'OK'
+            }).then((value) => {
+                // Show "Ordered Successfully" after clicking OK
+                if (value) {
+                    swal('Ordered Successfully');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
